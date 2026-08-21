@@ -2,15 +2,17 @@
 layout: about
 ---
 
-I build products from scratch. Currently Founding Engineer at [Pre6.ai](https://pre6.ai/), where I've taken product from zero to one - core systems, UI, landing page, target market research, positioning. The whole stack.
+I build products from scratch. Since November 2024 I've been Founding Engineer at [Pre6.ai](https://pre6.ai/), where I've taken product from zero to one - core systems, UI, landing page, target market research, building tech teams, positioning. The whole stack.
 
 I believe code and design must be shaped by market forces - you can't architect in a vacuum. The best systems emerge from tight feedback loops with real users, not from grand upfront designs.
 
 ## What I Do
 
-I write systems software in Rust and TypeScript. Distributed systems, databases, query engines - the infrastructure that has to work.
+These days I write mathematical and numerical software, in Rust, and make it fast. Computational geometry, fluid solvers (CFD - lattice-Boltzmann, free-surface, thermal), finite element methods, GPU kernels - the kind of code where correctness is a numerical question and performance is the difference between a tool people use and a tool people wait on.
 
-Before Pre6, I built data pipelines, a distributed SQL query engine, and various systems that needed to be lean and fast. I've been programming since I was 9, shipping professionally since 2017.
+That work sits somewhere between three things I like doing: reading the mathematics until I actually understand the method, implementing it so it doesn't fall over on real inputs, and then profiling it until it's quick. I'm comfortable across that whole range - deriving a discretisation, writing the CUDA kernel for it, and arguing about cache lines afterwards.
+
+Before that, I built data pipelines, a distributed SQL query engine, and various systems that needed to be lean and fast. I've been programming since I was 9, shipping professionally since 2017.
 
 Philosophy: [Unix](https://en.wikipedia.org/wiki/Unix_philosophy) + [TIGER_STYLE](https://github.com/tigerbeetle/tigerbeetle/blob/main/docs/TIGER_STYLE.md) + [Hard-Mode Rust](https://matklad.github.io/2022/10/06/hard-mode-rust.html). No bloat.
 
@@ -18,7 +20,7 @@ Philosophy: [Unix](https://en.wikipedia.org/wiki/Unix_philosophy) + [TIGER_STYLE
 
 **Mathematics**: Working through Fermat's Last Theorem, elliptic curves, modular forms, and hyperbolic manifolds. Not for applications - pure obsession with deep structure.
 
-**Systems**: Compilers (MLIR), computational geometry, concurrent programming. The hard problems at the intersection of theory and practice.
+**Systems**: Compilers (MLIR), concurrent programming, and how far you can push a numerical kernel before the hardware stops cooperating.
 
 ## Open Source
 
