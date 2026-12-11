@@ -1,41 +1,48 @@
 ---
 layout: about
+description: Vipul Vaibhaw, founding engineer at Pre6.ai. Geometry, simulation and numerical software in Rust.
 ---
 
-I build products from scratch. Since November 2024 I've been Founding Engineer at [Pre6.ai](https://pre6.ai/), where I've taken product from zero to one - core systems, UI, landing page, target market research, building tech teams, positioning. The whole stack.
+I'm a founding engineer at [Pre6.ai](https://pre6.ai/), where we build software that understands how parts get made. I've been there since November 2024.
 
-I believe code and design must be shaped by market forces - you can't architect in a vacuum. The best systems emerge from tight feedback loops with real users, not from grand upfront designs.
+Most of my time goes into [Costing](https://pre6.ai/costing/). A manufacturer uploads a CAD model and gets back what the part will cost to make, and why. It covers die casting, sand casting and injection molding.
 
-## What I Do
+## What I do
 
-These days I write mathematical and numerical software, in Rust, and make it fast. Computational geometry, fluid solvers (CFD - lattice-Boltzmann, free-surface, thermal), finite element methods, GPU kernels - the kind of code where correctness is a numerical question and performance is the difference between a tool people use and a tool people wait on.
+I write mathematical and numerical software, mostly in Rust, and make it fast. Geometry, physical simulation, and the product around them. It's the kind of code where correctness is a numerical question, and performance is the difference between a tool people use and a tool people wait on.
 
-That work sits somewhere between three things I like doing: reading the mathematics until I actually understand the method, implementing it so it doesn't fall over on real inputs, and then profiling it until it's quick. I'm comfortable across that whole range - deriving a discretisation, writing the CUDA kernel for it, and arguing about cache lines afterwards.
+I like the whole path: reading the mathematics until I understand the method, implementing it so it survives real inputs, profiling it until it's quick, and then watching someone use it. That last step matters most. Good systems come from tight feedback loops with real users, not grand upfront designs.
 
-Before that, I built data pipelines, a distributed SQL query engine, and various systems that needed to be lean and fast. I've been programming since I was 9, shipping professionally since 2017.
+Before this I built data pipelines and a distributed SQL query engine. I've been programming since I was 9, and shipping professionally since 2017.
 
 Philosophy: [Unix](https://en.wikipedia.org/wiki/Unix_philosophy) + [TIGER_STYLE](https://github.com/tigerbeetle/tigerbeetle/blob/main/docs/TIGER_STYLE.md) + [Hard-Mode Rust](https://matklad.github.io/2022/10/06/hard-mode-rust.html). No bloat.
 
-## Current Obsessions
+## Open source
 
-**Mathematics**: Working through Fermat's Last Theorem, elliptic curves, modular forms, and hyperbolic manifolds. Not for applications - pure obsession with deep structure.
+Things I've built:
 
-**Systems**: Compilers (MLIR), concurrent programming, and how far you can push a numerical kernel before the hardware stops cooperating.
+- [raft-rs](https://github.com/spacewalkhq/raft-rs) - an async Raft implementation in Rust that repairs corrupted logs from its peers.
+- [taper](https://github.com/vaibhawvipul/taper) - a small neural network library in Rust, with every gradient checked against finite differences.
+- [First Steps Towards Deep Learning](https://github.com/vaibhawvipul/First-steps-towards-Deep-Learning) - an open source book.
 
-## Open Source
+Things I've contributed to:
 
-I maintain [raft-rs](https://github.com/spacewalkhq/raft-rs) - an async Raft implementation with zero-copy storage. Built [taper](https://github.com/vaibhawvipul/taper), an autograd engine with SIMD-optimized ops.
+- [Apache DataFusion Comet](https://github.com/apache/datafusion-comet/pulls?q=is%3Apr+is%3Amerged+author%3Avaibhawvipul) - Spark-compatible casts and Parquet schema fixes.
+- [ParadeDB](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Avaibhawvipul+org%3Aparadedb) - a regex tokenizer and connection eviction.
+- Smaller patches to Arroyo, SGLang and Iceberg-rust.
 
-Contributor to [SGLang](https://github.com/sgl-project/sglang/pulls?q=is%3Apr+author%3Avaibhawvipul+is%3Aclosed) (LLM serving framework), [Apache Datafusion-Comet](https://github.com/apache/datafusion-comet/pulls?q=is%3Apr+author%3Avaibhawvipul+is%3Aclosed) (Spark accelerator in Rust), [Arroyo](https://github.com/ArroyoSystems/arroyo/pulls?q=is%3Apr+author%3Avaibhawvipul+is%3Aclosed) (stream processing), [Apache Iceberg-rust](https://github.com/apache/iceberg-rust/pulls?q=is%3Apr+author%3Avaibhawvipul+is%3Aclosed), and others.
+## Mathematics
+
+I have a mathematics degree, but I'm not a mathematician. I just can't leave it alone. It started with [trying to understand Fermat's Last Theorem](/2025/11/25/I-tried-to-understand-FLT.html), which led to [the upper half-plane](/2025/12/30/FLT-helped-me-find-upper-planes.html), [hyperbolic geometry](/2026/05/07/Hyperbolic-Geometry-part-1.html) and [exotic 4-manifolds](/2026/07/15/Exotic-Phenomena-in-Dimension-4.html). The long-term goal is to read Maryam Mirzakhani's work and follow it.
 
 ## Teaching
 
-I teach Rust, Distributed Systems, and OS at [Empowered Coder](https://empoweredcoder.com/). Former visiting faculty at [Fergusson College](https://fergusson.edu/). I speak at Rust meetups in Pune, Bangalore, and Mumbai.
+I was visiting faculty at [Fergusson College](https://fergusson.edu/), and I speak at Rust meetups in Pune, Bangalore and Mumbai.
 
 ## Background
 
-Mathematics degree (University of Pune), PG Diploma in AI/ML (IIIT Bangalore). The math background shapes how I think about systems - proofs before code.
+Mathematics degree (University of Pune), PG Diploma in AI/ML (IIIT Bangalore).
 
 ## Get in touch
 
-vaibhaw [dot] vipul [at] gmail [dot] com
+Write to me about geometry, simulation, Rust, or mathematics: vaibhaw [dot] vipul [at] gmail [dot] com
