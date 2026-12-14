@@ -1,17 +1,21 @@
 ---
 layout: about
-description: Vipul Vaibhaw, founding engineer at Pre6.ai. Geometry, simulation and numerical software in Rust.
+description: Vipul Vaibhaw, founding engineer at Pre6.ai. I built the first product solo, own the early P&L, lead engineering, and write geometry and GPU code in Rust.
 ---
 
-I'm a founding engineer at [Pre6.ai](https://pre6.ai/), where we build software that understands how parts get made. I've been there since November 2024.
+I'm a founding engineer at [Pre6.ai](https://pre6.ai/). We build AI for manufacturers: software that reads drawings and 3D models the way an engineer does, then helps with the quoting, planning and quality work that follows.
 
-Most of my time goes into [Costing](https://pre6.ai/costing/). A manufacturer uploads a CAD model and gets back what the part will cost to make, and why. It covers die casting, sand casting and injection molding.
+I joined in November 2024 and built the first version of the product on my own, from the initial architecture to production, then brought on our first alpha and beta customers. The job has grown with the company. Today I'm responsible for three things: the business around our products, the engineering team, and the core technology.
 
 ## What I do
 
-I write mathematical and numerical software, mostly in Rust, and make it fast. Geometry, physical simulation, and the product around them. It's the kind of code where correctness is a numerical question, and performance is the difference between a tool people use and a tool people wait on.
+**Product and business.** I own the early P&L for our products. That means pricing, customer discovery, production deployments, usage growth and revenue expansion. I work directly with customers on pilots, demos and live deployments, and what I learn there decides what we build next. [Costing](https://pre6.ai/costing/) is one of those products. A manufacturer uploads a CAD model and gets back what the part will cost to make, and why.
 
-I like the whole path: reading the mathematics until I understand the method, implementing it so it survives real inputs, profiling it until it's quick, and then watching someone use it. That last step matters most. Good systems come from tight feedback loops with real users, not grand upfront designs.
+**Team.** I lead engineering across architecture, development and production delivery, and I hire and mentor the early engineering team. I've written about how I think about it: [building tech teams](/2025/03/03/Building-tech-teams-for-future.html), [hiring engineers who ship kernels](/2025/04/22/How-to-Hire-Engineers-Who-Ship-Kernels.html) and [shipping deep tech that customers can trust](/2025/07/11/Product-Thinking-Deep-Tech.html).
+
+**Technology.** I own the core architecture: distributed compute, data pipelines and model execution. I still write code too, mostly geometry and simulation in Rust, with the heavy parts on the GPU.
+
+I like the whole path: reading the mathematics until I understand the method, implementing it so it survives real inputs, profiling it until it's quick, and then watching a customer use it and pay for it. That last step matters most. Good systems come from tight feedback loops with real users, not grand upfront designs.
 
 Before this I built data pipelines and a distributed SQL query engine. I've been programming since I was 9, and shipping professionally since 2017.
 
@@ -45,4 +49,4 @@ Mathematics degree (University of Pune), PG Diploma in AI/ML (IIIT Bangalore).
 
 ## Get in touch
 
-Write to me about geometry, simulation, Rust, or mathematics: vaibhaw [dot] vipul [at] gmail [dot] com
+If you're a founder or an investor working on deep tech, or you want to talk about geometry, simulation, Rust or mathematics, write to me: vaibhaw [dot] vipul [at] gmail [dot] com
